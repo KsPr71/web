@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 300 1230 710" width="1230" height="710">
+  <title>WinCopier animado</title>
+  <style>
+    .s { animation: hue 3s linear infinite; }
+    .s1 { animation-delay: -1s; }
+    .s2 { animation-delay: -2s; }
+    .s3 { animation-delay: 0s; }
+    @keyframes hue {
+      0%    { fill: #FB9A0A; }
+      33.3% { fill: #7F0067; }
+      66.6% { fill: #FF0066; }
+      100%  { fill: #FB9A0A; }
+    }
+
+    .cat {
+      transform-box: view-box;
+      transform-origin: 640px 600px;
+      animation: run 0.56s ease-in-out infinite;
+    }
+    @keyframes run {
+      0%   { transform: translate(0, 0) rotate(0deg); }
+      25%  { transform: translate(4px, -18px) rotate(-1.6deg); }
+      50%  { transform: translate(0, 0) rotate(0deg); }
+      75%  { transform: translate(-4px, 8px) rotate(1deg); }
+      100% { transform: translate(0, 0) rotate(0deg); }
+    }
+
+    .wd { opacity: 0; animation: wind 1.1s linear infinite; }
+    @keyframes wind {
+      0%   { transform: translateX(260px); opacity: 0; }
+      20%  { opacity: 0.55; }
+      80%  { opacity: 0.4; }
+      100% { transform: translateX(-520px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .s, .cat, .wd { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="wclip">
+      <polygon points="52,323 1240,323 815,993 635,690 455,990"/>
+    </clipPath>
+  </defs>
+
+  <!-- Franjas -->
+  <polygon class="s s1" fill="#7F0067" points="52,323 418,323 635,690 455,990"/>
+  <polygon class="s s2" fill="#FF0066" points="418,323 825,323 1008,688 815,993 635,690"/>
+  <polygon class="s s3" fill="#FB9A0A" points="825,323 1240,323 1008,688"/>
+
+  <!-- Líneas de viento -->
+  <g clip-path="url(#wclip)" stroke="#FFFFFF" stroke-linecap="round">
+    <line class="wd" x1="900"  y1="400" x2="1080" y2="400" stroke-width="5" style="animation-delay:0s"/>
+    <line class="wd" x1="980"  y1="720" x2="1120" y2="720" stroke-width="4" style="animation-delay:-0.4s"/>
+    <line class="wd" x1="1000" y1="360" x2="1120" y2="360" stroke-width="3" style="animation-delay:-0.75s"/>
+    <line class="wd" x1="760"  y1="860" x2="880"  y2="860" stroke-width="4" style="animation-delay:-0.2s"/>
+  </g>
+
+  <!-- Leopardo -->
+  <g class="cat">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M245 563 C380 505 520 472 655 467 C648 440 650 412 680 410 C720 408 760 425 778 445 C840 448 900 470 922 505 C930 520 925 528 930 535 C950 550 965 562 978 577 C972 600 955 622 925 630 C912 650 895 665 870 668 C850 670 838 668 835 662 C845 652 852 645 855 640 C830 625 810 618 790 620 C730 625 680 650 635 690 C560 712 420 750 352 820 C400 730 520 650 620 612 C500 600 380 615 298 653 C400 590 520 555 635 548 C500 535 360 540 245 563 Z M820 505 C850 508 880 515 890 530 L888 545 C870 540 845 525 820 505 Z M678 437 C700 440 735 452 752 465 C735 470 722 478 712 490 C695 475 682 455 678 437 Z"/>
+  </g>
+</svg>
