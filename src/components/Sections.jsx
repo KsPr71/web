@@ -28,7 +28,7 @@ export function Nav({ theme, onToggleTheme }) {
     <header className={`nav ${scrolled ? 'nav-scrolled' : ''}`}>
       <div className="container nav-inner">
         <a href="#inicio" className="brand" aria-label="WinCopier, inicio">
-          <img src="/logo.png" alt="" width="40" height="32" />
+          <img src="/logo.png" alt="" width="46" height="26" />
           <span>WinCopier</span>
         </a>
         <nav className={`nav-links ${open ? 'is-open' : ''}`} aria-label="Principal">
@@ -400,7 +400,7 @@ export function Footer() {
     <footer className="footer">
       <div className="container footer-inner">
         <a href="#inicio" className="brand">
-          <img src="/logo.png" alt="" width="32" height="26" />
+          <img src="/logo.png" alt="" width="39" height="22" />
           <span>WinCopier</span>
         </a>
         <nav aria-label="Pie de página">

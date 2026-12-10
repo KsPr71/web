@@ -3,9 +3,9 @@
 
 // TODO: sustituye por las URL reales de descarga y contacto.
 export const LINKS = {
-  download: '#descargar',
-  licenseRequest: 'mailto:ventas@wincopier.example?subject=Licencia%20WinCopier%20Comercial',
-  support: 'mailto:soporte@wincopier.example',
+  download: 'https://github.com/KsPr71/WinCopier/releases/download/untagged-28a1515a59ea56fffab4/WinCopier-0.11.19-win-x64-Setup.exe',
+  licenseRequest: 'novadev2026@gmail.com',
+  support: 'novadev2026@gmail.com',
 };
 
 export const REQUIREMENTS = 'Windows 11 · 64 bits';
