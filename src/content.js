@@ -3,8 +3,8 @@
 
 // TODO: sustituye por las URL reales de descarga y contacto.
 export const LINKS = {
-  download: 'https://github.com/KsPr71/WinCopier-Downloads/releases/download/v0.11.19/WinCopier-0.11.19-win-x64-Setup.exe',
-  licenseRequest: 'novadev2026@gmail.com',
+  download: 'https://github.com/KsPr71/WinCopier-Downloads/releases/latest/download/WinCopier-latest-win-x64-Setup.exe',
+  licenseRequest: 'https://wa.me/5356931759?text=Hola%2C%20me%20interesa%20solicitar%20la%20activaci%C3%B3n%20de%20WinCopier%20Comercial.',
   support: 'novadev2026@gmail.com',
 };
 
